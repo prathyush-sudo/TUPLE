@@ -4,8 +4,8 @@ def p(r):
     while (s<e):
         if (r[s] != r[e]):
            return False
-    s+=1
-    e-=1
+        s+=1
+        e-=1
     return True
 r=(1,2,2,1,2,2,1)
 if (p(r)):
